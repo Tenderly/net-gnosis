@@ -26,14 +26,14 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ethereum/go-ethereum/cmd/devp2p/internal/v4test"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/p2p/discover"
-	"github.com/ethereum/go-ethereum/p2p/enode"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-gnosis/cmd/devp2p/internal/v4test"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/crypto"
+	"github.com/tenderly/net-gnosis/log"
+	"github.com/tenderly/net-gnosis/p2p/discover"
+	"github.com/tenderly/net-gnosis/p2p/enode"
+	"github.com/tenderly/net-gnosis/params"
+	"github.com/tenderly/net-gnosis/rpc"
 	"github.com/urfave/cli/v2"
 )
 

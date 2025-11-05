@@ -17,10 +17,10 @@
 package stateless
 
 import (
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/ethdb"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/core/rawdb"
+	"github.com/tenderly/net-gnosis/crypto"
+	"github.com/tenderly/net-gnosis/ethdb"
 )
 
 // MakeHashDB imports tries, codes and block hashes from a witness into a new

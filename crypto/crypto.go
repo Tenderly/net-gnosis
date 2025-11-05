@@ -30,9 +30,9 @@ import (
 	"os"
 	"sync"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/math"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/common/math"
+	"github.com/tenderly/net-gnosis/rlp"
 	"golang.org/x/crypto/sha3"
 )
 

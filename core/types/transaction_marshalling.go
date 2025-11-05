@@ -21,9 +21,9 @@ import (
 	"errors"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/crypto/kzg4844"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/common/hexutil"
+	"github.com/tenderly/net-gnosis/crypto/kzg4844"
 	"github.com/holiman/uint256"
 )
 

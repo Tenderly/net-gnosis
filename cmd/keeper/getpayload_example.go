@@ -23,11 +23,11 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/core/stateless"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-gnosis/common/hexutil"
+	"github.com/tenderly/net-gnosis/core/stateless"
+	"github.com/tenderly/net-gnosis/core/types"
+	"github.com/tenderly/net-gnosis/params"
+	"github.com/tenderly/net-gnosis/rlp"
 )
 
 // ExtWitness is a witness RLP encoding for transferring across clients.

@@ -5,13 +5,13 @@ package aura_test
 
 // 	"github.com/stretchr/testify/require"
 
-// 	"github.com/ethereum/go-ethereum-lib/kv/memdb"
-// 	libcommon "github.com/ethereum/go-ethereum/common"
+// 	"github.com/tenderly/net-gnosis-lib/kv/memdb"
+// 	libcommon "github.com/tenderly/net-gnosis/common"
 
-// 	"github.com/ethereum/go-ethereum/consensus/aura"
-// 	"github.com/ethereum/go-ethereum/core"
-// 	"github.com/ethereum/go-ethereum/core/types"
-// 	"github.com/ethereum/go-ethereum/trie"
+// 	"github.com/tenderly/net-gnosis/consensus/aura"
+// 	"github.com/tenderly/net-gnosis/core"
+// 	"github.com/tenderly/net-gnosis/core/types"
+// 	"github.com/tenderly/net-gnosis/trie"
 // )
 
 // Check that the first block of Gnosis Chain, which doesn't have any transactions,

@@ -24,13 +24,13 @@ import (
 	"math/big"
 	"os"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/common/math"
-	"github.com/ethereum/go-ethereum/consensus/clique"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/common/hexutil"
+	"github.com/tenderly/net-gnosis/common/math"
+	"github.com/tenderly/net-gnosis/consensus/clique"
+	"github.com/tenderly/net-gnosis/core/types"
+	"github.com/tenderly/net-gnosis/crypto"
+	"github.com/tenderly/net-gnosis/rlp"
 	"github.com/urfave/cli/v2"
 )
 

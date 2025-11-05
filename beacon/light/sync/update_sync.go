@@ -19,12 +19,12 @@ package sync
 import (
 	"sort"
 
-	"github.com/ethereum/go-ethereum/beacon/light"
-	"github.com/ethereum/go-ethereum/beacon/light/request"
-	"github.com/ethereum/go-ethereum/beacon/params"
-	"github.com/ethereum/go-ethereum/beacon/types"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-gnosis/beacon/light"
+	"github.com/tenderly/net-gnosis/beacon/light/request"
+	"github.com/tenderly/net-gnosis/beacon/params"
+	"github.com/tenderly/net-gnosis/beacon/types"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/log"
 )
 
 const maxUpdateRequest = 8 // maximum number of updates requested in a single request

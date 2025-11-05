@@ -28,7 +28,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common/math"
+	"github.com/tenderly/net-gnosis/common/math"
 	"github.com/holiman/uint256"
 )
 

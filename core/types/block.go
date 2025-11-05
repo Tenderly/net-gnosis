@@ -28,9 +28,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/common/hexutil"
+	"github.com/tenderly/net-gnosis/rlp"
 	"github.com/ethereum/go-verkle"
 )
 

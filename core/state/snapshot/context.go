@@ -23,11 +23,11 @@ import (
 	"math"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/ethdb/memorydb"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/core/rawdb"
+	"github.com/tenderly/net-gnosis/ethdb"
+	"github.com/tenderly/net-gnosis/ethdb/memorydb"
+	"github.com/tenderly/net-gnosis/log"
 )
 
 const (

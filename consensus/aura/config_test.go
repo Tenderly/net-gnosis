@@ -6,8 +6,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/params"
 )
 
 func TestGnosisBlockRewardContractTransitions(t *testing.T) {

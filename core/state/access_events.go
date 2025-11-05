@@ -20,10 +20,10 @@ import (
 	"maps"
 	gomath "math"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/math"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/trie/utils"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/common/math"
+	"github.com/tenderly/net-gnosis/params"
+	"github.com/tenderly/net-gnosis/trie/utils"
 	"github.com/holiman/uint256"
 )
 

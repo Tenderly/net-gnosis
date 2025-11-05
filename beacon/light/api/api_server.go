@@ -19,11 +19,11 @@ package api
 import (
 	"reflect"
 
-	"github.com/ethereum/go-ethereum/beacon/light/request"
-	"github.com/ethereum/go-ethereum/beacon/light/sync"
-	"github.com/ethereum/go-ethereum/beacon/types"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-gnosis/beacon/light/request"
+	"github.com/tenderly/net-gnosis/beacon/light/sync"
+	"github.com/tenderly/net-gnosis/beacon/types"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/log"
 )
 
 // ApiServer is a wrapper around BeaconLightApi that implements request.requestServer.

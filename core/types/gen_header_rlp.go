@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"errors"
 	
-	"github.com/ethereum/go-ethereum/rlp"
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-gnosis/rlp"
+	"github.com/tenderly/net-gnosis/common"
 )
 
 func (obj *Header) EncodeRLP(_w io.Writer) error {

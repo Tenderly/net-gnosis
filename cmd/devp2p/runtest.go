@@ -19,10 +19,10 @@ package main
 import (
 	"os"
 
-	"github.com/ethereum/go-ethereum/cmd/devp2p/internal/v4test"
-	"github.com/ethereum/go-ethereum/internal/flags"
-	"github.com/ethereum/go-ethereum/internal/utesting"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-gnosis/cmd/devp2p/internal/v4test"
+	"github.com/tenderly/net-gnosis/internal/flags"
+	"github.com/tenderly/net-gnosis/internal/utesting"
+	"github.com/tenderly/net-gnosis/log"
 	"github.com/urfave/cli/v2"
 )
 

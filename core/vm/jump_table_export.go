@@ -19,7 +19,7 @@ package vm
 import (
 	"errors"
 
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-gnosis/params"
 )
 
 // LookupInstructionSet returns the instruction set for the fork configured by

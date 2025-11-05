@@ -21,10 +21,10 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/forkid"
-	"github.com/ethereum/go-ethereum/p2p"
-	"github.com/ethereum/go-ethereum/p2p/enode"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/core/forkid"
+	"github.com/tenderly/net-gnosis/p2p"
+	"github.com/tenderly/net-gnosis/p2p/enode"
 )
 
 // Tests that handshake failures are detected and reported correctly.
