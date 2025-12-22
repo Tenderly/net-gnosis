@@ -21,8 +21,8 @@ import (
 	mrand "math/rand"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/params"
 	"github.com/holiman/uint256"
 )
 

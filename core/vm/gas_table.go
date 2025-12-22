@@ -20,9 +20,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/math"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/common/math"
+	"github.com/tenderly/net-gnosis/params"
 )
 
 // memoryGasCost calculates the quadratic gas for memory expansion. It does so

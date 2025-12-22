@@ -3,8 +3,8 @@ package aurainterfaces
 import (
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/consensus"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/consensus"
 )
 
 // see openethereum/crates/ethcore/res/contracts/block_reward.json

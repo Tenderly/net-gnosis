@@ -24,13 +24,13 @@ import (
 	"os"
 	"time"
 
-	"github.com/ethereum/go-ethereum"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/internal/utesting"
-	"github.com/ethereum/go-ethereum/rlp"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-gnosis"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/core/types"
+	"github.com/tenderly/net-gnosis/crypto"
+	"github.com/tenderly/net-gnosis/internal/utesting"
+	"github.com/tenderly/net-gnosis/rlp"
+	"github.com/tenderly/net-gnosis/rpc"
 )
 
 type filterTestSuite struct {

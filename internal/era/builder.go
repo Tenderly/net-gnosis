@@ -24,10 +24,10 @@ import (
 	"io"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/internal/era/e2store"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/core/types"
+	"github.com/tenderly/net-gnosis/internal/era/e2store"
+	"github.com/tenderly/net-gnosis/rlp"
 	"github.com/golang/snappy"
 )
 

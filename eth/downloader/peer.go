@@ -24,11 +24,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/eth/protocols/eth"
-	"github.com/ethereum/go-ethereum/event"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/p2p/msgrate"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/eth/protocols/eth"
+	"github.com/tenderly/net-gnosis/event"
+	"github.com/tenderly/net-gnosis/log"
+	"github.com/tenderly/net-gnosis/p2p/msgrate"
 )
 
 const (

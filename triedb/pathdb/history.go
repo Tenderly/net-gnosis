@@ -21,9 +21,9 @@ import (
 	"fmt"
 	"iter"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/ethdb"
+	"github.com/tenderly/net-gnosis/log"
 )
 
 // historyType represents the category of historical data.

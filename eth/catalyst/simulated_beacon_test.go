@@ -23,16 +23,16 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/eth"
-	"github.com/ethereum/go-ethereum/eth/ethconfig"
-	"github.com/ethereum/go-ethereum/miner"
-	"github.com/ethereum/go-ethereum/node"
-	"github.com/ethereum/go-ethereum/p2p"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/core"
+	"github.com/tenderly/net-gnosis/core/types"
+	"github.com/tenderly/net-gnosis/crypto"
+	"github.com/tenderly/net-gnosis/eth"
+	"github.com/tenderly/net-gnosis/eth/ethconfig"
+	"github.com/tenderly/net-gnosis/miner"
+	"github.com/tenderly/net-gnosis/node"
+	"github.com/tenderly/net-gnosis/p2p"
+	"github.com/tenderly/net-gnosis/params"
 )
 
 func startSimulatedBeaconEthService(t *testing.T, genesis *core.Genesis, period uint64) (*node.Node, *eth.Ethereum, *SimulatedBeacon) {

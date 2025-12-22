@@ -23,14 +23,14 @@ import (
 	"testing"
 
 	"github.com/davecgh/go-spew/spew"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/consensus/beacon"
-	"github.com/ethereum/go-ethereum/consensus/ethash"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/triedb"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/consensus/beacon"
+	"github.com/tenderly/net-gnosis/consensus/ethash"
+	"github.com/tenderly/net-gnosis/core/rawdb"
+	"github.com/tenderly/net-gnosis/core/types"
+	"github.com/tenderly/net-gnosis/crypto"
+	"github.com/tenderly/net-gnosis/params"
+	"github.com/tenderly/net-gnosis/triedb"
 )
 
 func TestGeneratePOSChain(t *testing.T) {

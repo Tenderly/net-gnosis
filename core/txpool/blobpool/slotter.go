@@ -17,8 +17,8 @@
 package blobpool
 
 import (
-	"github.com/ethereum/go-ethereum/consensus/misc/eip4844"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-gnosis/consensus/misc/eip4844"
+	"github.com/tenderly/net-gnosis/params"
 	"github.com/holiman/billy"
 )
 

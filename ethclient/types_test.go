@@ -22,8 +22,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/ethereum/go-ethereum"
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-gnosis"
+	"github.com/tenderly/net-gnosis/common"
 )
 
 func TestToFilterArg(t *testing.T) {

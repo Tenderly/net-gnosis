@@ -24,12 +24,12 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/accounts/abi/abigen"
-	"github.com/ethereum/go-ethereum/cmd/utils"
-	"github.com/ethereum/go-ethereum/common/compiler"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/internal/flags"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-gnosis/accounts/abi/abigen"
+	"github.com/tenderly/net-gnosis/cmd/utils"
+	"github.com/tenderly/net-gnosis/common/compiler"
+	"github.com/tenderly/net-gnosis/crypto"
+	"github.com/tenderly/net-gnosis/internal/flags"
+	"github.com/tenderly/net-gnosis/log"
 	"github.com/urfave/cli/v2"
 )
 

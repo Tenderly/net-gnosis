@@ -19,7 +19,7 @@ package tests
 import (
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-gnosis/common"
 )
 
 func TestTransaction(t *testing.T) {

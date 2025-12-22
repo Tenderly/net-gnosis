@@ -10,15 +10,15 @@ import (
 
 	lru "github.com/hashicorp/golang-lru/v2"
 
-	"github.com/ethereum/go-ethereum/accounts/abi"
-	"github.com/ethereum/go-ethereum/accounts/abi/bind"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/consensus/aura/auraabi"
-	"github.com/ethereum/go-ethereum/consensus/aura/aurainterfaces"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-gnosis/accounts/abi"
+	"github.com/tenderly/net-gnosis/accounts/abi/bind"
+	"github.com/tenderly/net-gnosis/common"
+	"github.com/tenderly/net-gnosis/consensus/aura/auraabi"
+	"github.com/tenderly/net-gnosis/consensus/aura/aurainterfaces"
+	"github.com/tenderly/net-gnosis/core/types"
+	"github.com/tenderly/net-gnosis/crypto"
+	"github.com/tenderly/net-gnosis/log"
+	"github.com/tenderly/net-gnosis/rlp"
 )
 
 // nolint
